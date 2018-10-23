@@ -1,4 +1,4 @@
-# graphql_with_nodejs
+# graphql_with_nodejs and firebase
 The context of this page is to demonstrate the integration of graphql with firebase and nodejs. It will include some basic concepts/keyword and its description whenever is required. 
 
  1. Dependency:

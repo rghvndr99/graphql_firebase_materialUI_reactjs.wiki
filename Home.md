@@ -7,6 +7,14 @@ The context of this page is to demonstrate the integration of graphql with fireb
 
 ![dependency](https://github.com/rghvndr99/graphql_with_nodejs/blob/master/code-snippet/dependency.PNG)
 
+2. add firebase in app
+   To add firebase in app, following steps/code needs to be done.
+   ![firebase setup](https://github.com/rghvndr99/repo-code-snippet/blob/master/graphql_firebase_materialUI_reactjs/firebasesetup.PNG)
+   * include dependency using **require ("firebase")**.
+   * config obj
+     this object will be provided by firebase while creating the database.
+     
+   * Create database instance. (**firebase.database()**) It will be available across the app.
  
 
  1. Add graphql with nodejs:
@@ -55,6 +63,6 @@ Note: Please check (Mutations and Input Types | GraphQL.js Tutorial ) for more i
       Step1: http://localhostportNo/graphql will receive a post request with the query as updateuser  
       Step2: resolver will execute the corresponding function that is getUpdatedUser(obj).  
 
-      ![ updateuserdatabase](https://github.com/rghvndr99/graphql_with_nodejs/blob/master/code-snippet/getUpdateUserWithoutDataBase.PNG)  
+      ![update user](https://github.com/rghvndr99/repo-code-snippet/blob/master/graphql_firebase_materialUI_reactjs/updateuser.PNG)  
   Step3: getUpdatedUser(obj) will return updated data which will be captured and rendered on the front end.
 

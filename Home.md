@@ -57,7 +57,7 @@ Note: Please check (Mutations and Input Types | GraphQL.js Tutorial ) for more i
      step1: URL for network request. (http://localhostportNo/graphql)  
    ![url](https://github.com/rghvndr99/repo-code-snippet/blob/master/graphql_firebase_materialUI_reactjs/URL.PNG)   
     Step2: make the network request.  
-![update user](https://github.com/rghvndr99/repo-code-snippet/blob/master/graphql_firebase_materialUI_reactjs/updateuser.PNG)  
+![update user](https://github.com/rghvndr99/repo-code-snippet/blob/master/graphql_firebase_materialUI_reactjs/updateuser-UI.PNG)  
 
      *  Server side:  
       Step1: http://localhostportNo/graphql will receive a post request with the query as updateuser  
